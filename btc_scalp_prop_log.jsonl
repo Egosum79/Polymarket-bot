@@ -11674,3 +11674,4 @@
 {"timestamp": "2026-12-01T00:05:11.398062+00:00", "action": "PASS", "bet_side": null, "bet_usd": 0, "our_prob": 0.9212, "market_prob": 0.915, "edge": 0.0062, "conviccion_propia": 0.4212, "contra_momentum": false, "btc_price": 59424.44, "rsi": 20.24, "ema_diff": -91.76, "window_momentum": -0.2946, "market_id": "7466855", "market_q": "Bitcoin Up or Down - November 30, 7:00PM-7:15PM ET", "used_model": true}
 {"timestamp": "2026-12-01T00:10:19.973870+00:00", "action": "NO_MARKET"}
 {"timestamp": "2026-12-01T00:15:12.232853+00:00", "action": "NO_MARKET"}
+{"timestamp": "2026-12-01T00:20:13.449541+00:00", "action": "NO_MARKET"}
