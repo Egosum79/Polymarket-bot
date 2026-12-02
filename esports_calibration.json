@@ -1,6 +1,6 @@
 {
   "calibrador": "esports",
-  "trained_at": "2026-12-01T00:04:37.076452+00:00",
+  "trained_at": "2026-12-02T08:39:23.203035+00:00",
   "n_samples": 3690,
   "feature": "logit(p_cruda_lado_apostado)",
   "l2": 0.0,
