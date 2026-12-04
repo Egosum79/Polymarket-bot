@@ -2867,3 +2867,4 @@
 {"timestamp": "2026-12-03T22:00:20.341517+00:00", "action": "SKIP", "reason": "NEUTRAL", "btc_price": 53786.8, "rsi": 42.15, "ema_signal": "DOWN", "macd_signal": "UP", "momentum_1h": 0.075}
 {"timestamp": "2026-12-03T23:00:20.900636+00:00", "action": "SKIP", "reason": "NEUTRAL", "btc_price": 53633.23, "rsi": 52.78, "ema_signal": "DOWN", "macd_signal": "UP", "momentum_1h": -0.172}
 {"timestamp": "2026-12-04T00:00:19.399958+00:00", "action": "SKIP", "reason": "NEUTRAL", "btc_price": 52963.2, "rsi": 50.15, "ema_signal": "DOWN", "macd_signal": "UP", "momentum_1h": 0.208}
+{"timestamp": "2026-12-04T01:00:40.572895+00:00", "action": "SKIP", "reason": "NEUTRAL", "btc_price": 52914.78, "rsi": 51.84, "ema_signal": "DOWN", "macd_signal": "UP", "momentum_1h": 0.066}
