@@ -12887,3 +12887,4 @@
 {"timestamp": "2026-12-05T04:35:09.864639+00:00", "action": "PASS", "bet_side": null, "bet_usd": 0, "our_prob": 0.8476, "market_prob": 0.665, "edge": 0.1826, "conviccion_propia": 0.3476, "contra_momentum": false, "btc_price": 44761.71, "rsi": 65.71, "ema_diff": 59.96, "window_momentum": -0.1966, "market_id": "7570107", "market_q": "Bitcoin Up or Down - December 4, 11:30PM-11:45PM ET", "used_model": true}
 {"timestamp": "2026-12-05T04:40:11.550262+00:00", "action": "PASS", "bet_side": null, "bet_usd": 0, "our_prob": 0.9704, "market_prob": 0.785, "edge": 0.1854, "conviccion_propia": 0.4704, "contra_momentum": false, "btc_price": 44619.25, "rsi": 51.97, "ema_diff": -4.42, "window_momentum": -0.5142, "market_id": "7570107", "market_q": "Bitcoin Up or Down - December 4, 11:30PM-11:45PM ET", "used_model": true}
 {"timestamp": "2026-12-05T04:45:10.546666+00:00", "action": "NO_MARKET"}
+{"timestamp": "2026-12-05T04:50:18.174117+00:00", "action": "NO_MARKET"}
