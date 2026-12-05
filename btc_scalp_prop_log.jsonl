@@ -13042,3 +13042,4 @@
 {"timestamp": "2026-12-05T17:25:11.621030+00:00", "action": "NO_MARKET"}
 {"timestamp": "2026-12-05T17:30:13.386734+00:00", "action": "BET", "bet_side": "DOWN", "bet_usd": 40.6, "our_prob": 0.7894, "market_prob": 0.5449999999999999, "edge": 0.2444, "conviccion_propia": 0.2894, "contra_momentum": false, "btc_price": 44294.35, "rsi": 74.39, "ema_diff": 290.92, "window_momentum": -0.1087, "market_id": "7580891", "market_q": "Bitcoin Up or Down - December 5, 12:30PM-12:45PM ET", "used_model": true}
 {"timestamp": "2026-12-05T17:35:11.145502+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7580891"}
+{"timestamp": "2026-12-05T17:40:17.444170+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7580891"}
