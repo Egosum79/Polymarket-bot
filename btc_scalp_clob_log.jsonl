@@ -3370,3 +3370,4 @@
 {"timestamp": "2026-12-05T09:30:19.788510+00:00", "action": "BET", "reason": null, "bet_side": "UP", "bet_usd": 10.0, "our_prob_up": 0.6103, "our_prob": 0.6103, "market_prob": 0.4975, "fill_vwap": 0.48, "fee_per_share": 0.0175, "edge_neto": 0.1128, "lado_evaluado": "UP", "ask_up": 0.48, "ask_down": 0.53, "bid_up": 0.47, "bid_down": 0.52, "gamma_prob_up": 0.515, "conviccion_propia": 0.1103, "contra_momentum": false, "btc_price": 44535.99, "rsi": 39.61, "ema_diff": -84.11, "window_momentum": 0.027, "market_id": "7572830", "market_q": "Bitcoin Up or Down - December 5, 4:30AM-4:45AM ET", "market_end": "2026-12-05T09:45:00Z", "used_model": true}
 {"timestamp": "2026-12-05T09:35:09.704944+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7572830"}
 {"timestamp": "2026-12-05T09:40:12.342437+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7572830"}
+{"timestamp": "2026-12-05T09:45:15.733750+00:00", "action": "NO_MARKET"}
