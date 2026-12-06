@@ -26667,3 +26667,4 @@
 {"timestamp": "2026-12-06T07:20:13.824651+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7598313"}
 {"timestamp": "2026-12-06T07:25:12.478687+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7598313"}
 {"timestamp": "2026-12-06T07:30:14.432776+00:00", "action": "BET", "bet_side": "UP", "bet_usd": 10.0, "our_prob": 0.8188, "market_prob": 0.605, "edge": 0.2138, "conviccion_propia": 0.3188, "contra_momentum": false, "btc_price": 43719.72, "rsi": 50.3, "ema_diff": 13.81, "window_momentum": 0.2446, "market_id": "7598428", "market_q": "Bitcoin Up or Down - December 6, 2:30AM-2:45AM ET", "used_model": true}
+{"timestamp": "2026-12-06T07:35:12.861982+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7598428"}
