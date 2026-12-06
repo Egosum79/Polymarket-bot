@@ -3553,3 +3553,4 @@
 {"timestamp": "2026-12-06T00:35:10.543346+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7593196"}
 {"timestamp": "2026-12-06T00:40:11.579264+00:00", "action": "SKIP", "reason": "YA_APOSTADO", "market_id": "7593196"}
 {"timestamp": "2026-12-06T00:45:11.995138+00:00", "action": "NO_MARKET"}
+{"timestamp": "2026-12-06T00:50:11.288933+00:00", "action": "NO_MARKET"}
