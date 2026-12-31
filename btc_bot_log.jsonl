@@ -3109,3 +3109,4 @@
 {"timestamp": "2026-12-30T11:40:05.753488+00:00", "action": "BET", "bet_side": "UP", "bet_usd": 10.0, "our_prob": 0.545, "market_prob": 0.255, "edge": 0.29, "conviccion_propia": 0.045, "btc_price": 48902.02, "rsi": 68.36, "ema_signal": "UP", "macd_signal": "UP", "strength": 0.667, "momentum_1h": 0.137, "market_id": "8110597", "market_q": "Bitcoin Up or Down - December 30, 6:30AM-6:45AM ET", "used_model": true}
 {"timestamp": "2026-12-30T19:15:55.605788+00:00", "action": "SKIP", "reason": "NEUTRAL", "btc_price": 48352.1, "rsi": 41.97, "ema_signal": "UP", "macd_signal": "DOWN", "momentum_1h": 0.035}
 {"timestamp": "2026-12-31T00:56:37.043886+00:00", "action": "NO_MARKET", "btc_price": 51002.49, "rsi": 75.0, "ema_signal": "UP", "macd_signal": "UP", "momentum_1h": 2.005}
+{"timestamp": "2026-12-31T07:47:47.744160+00:00", "action": "NO_MARKET", "btc_price": 51283.64, "rsi": 81.64, "ema_signal": "UP", "macd_signal": "UP", "momentum_1h": 0.583}
